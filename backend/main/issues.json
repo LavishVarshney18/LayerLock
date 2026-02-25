@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "description": "asdfasfd",
+    "critical_level": "High",
+    "deadline": "2026-02-26T06:17",
+    "status": "open",
+    "image_url": "/uploads/1771969484537.jpg",
+    "technician_username": null,
+    "reporter_username": "employee1",
+    "created_at": "2026-02-24 21:44:44"
+  },
+  {
+    "id": 2,
+    "description": "sfdhg",
+    "critical_level": "High",
+    "deadline": "2026-02-26T08:21",
+    "status": "open",
+    "image_url": "/uploads/1771969909187.jpg",
+    "technician_username": null,
+    "reporter_username": "employee1",
+    "created_at": "2026-02-24 21:51:49"
+  }
+]

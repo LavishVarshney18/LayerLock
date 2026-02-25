@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #06edf9;
+  --color-secondary: #FF8C00;
+  --color-accent-yellow: #facc15;
+  --color-emerald-green: #10b981;
+  --color-ruby-red: #ef4444;
+  --color-charcoal: #121212;
+  --color-background-dark: #0a0f10;
+  --color-surface-dark: #161d1f;
+
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background-dark font-display text-slate-100 antialiased;
+  }
+}
+
+@layer components {
+
+  /* Common utilities migrated from vanilla HTML */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(0, 242, 255, 0.1);
+  }
+
+  .glass-panel {
+    @apply bg-surface-dark/60 backdrop-blur-xl border border-white/5;
+  }
+
+  .cyan-glow {
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+  }
+
+  .neon-cyan-glow {
+    box-shadow: 0 0 20px rgba(6, 237, 249, 0.25);
+  }
+
+  .orange-glow {
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+  }
+
+  .neon-red-glow {
+    box-shadow: 0 0 15px rgba(255, 0, 60, 0.4);
+    filter: blur(0.3px);
+  }
+
+  .animate-pulse-orange {
+    animation: pulse-border 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse-border {
+    0% {
+      border-color: rgba(255, 140, 0, 0.4);
+    }
+
+    50% {
+      border-color: rgba(255, 140, 0, 1);
+    }
+
+    100% {
+      border-color: rgba(255, 140, 0, 0.4);
+    }
+  }
+
+  /* Custom Scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(6, 237, 249, 0.3);
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(6, 237, 249, 0.5);
+  }
+}

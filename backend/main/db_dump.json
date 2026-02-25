@@ -1,0 +1,38 @@
+[
+  {
+    "id": 3,
+    "description": "fasdf",
+    "critical_level": "Low",
+    "deadline": "2026-02-27T15:04",
+    "status": "resolved",
+    "image_url": "/uploads/1772001252493.png",
+    "technician_username": "tech1",
+    "reporter_username": "employee1",
+    "created_at": "2026-02-25 06:34:12",
+    "resolution_image_url": null
+  },
+  {
+    "id": 4,
+    "description": "sagfsdf",
+    "critical_level": "Low",
+    "deadline": "2026-02-27T12:09",
+    "status": "resolved",
+    "image_url": "/uploads/1772001592389.png",
+    "technician_username": "tech2",
+    "reporter_username": "employee1",
+    "created_at": "2026-02-25 06:39:52",
+    "resolution_image_url": null
+  },
+  {
+    "id": 5,
+    "description": "it is not working",
+    "critical_level": "High",
+    "deadline": "2026-02-27T18:02",
+    "status": "resolved",
+    "image_url": "/uploads/1772008347481.png",
+    "technician_username": "tech2",
+    "reporter_username": "employee1",
+    "created_at": "2026-02-25 08:32:27",
+    "resolution_image_url": null
+  }
+]
