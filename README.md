@@ -1,6 +1,6 @@
-# Industrial Flow
+# LayerLock
 
-Industrial Flow is a comprehensive issue tracking and escalation web application designed specifically for industrial and field environments. It features robust Role-Based Access Control (RBAC), multi-layer dashboards, and Two-Factor Authentication (2FA) for secure operational management.
+LayerLock is a comprehensive issue tracking and escalation web application designed specifically for industrial and field environments. It features robust Role-Based Access Control (RBAC), multi-layer dashboards, and Two-Factor Authentication (2FA) for secure operational management.
 
 ## 🚀 Features
 - **Role-Based Access Control (RBAC):**
